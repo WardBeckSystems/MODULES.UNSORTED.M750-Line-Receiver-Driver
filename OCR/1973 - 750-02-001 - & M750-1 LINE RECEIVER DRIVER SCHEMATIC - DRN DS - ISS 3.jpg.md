@@ -35,7 +35,7 @@ Wiki page: [M750](../../../../PAGES/M750.md)
 - **Title block:** (345, 11)–(428, 31) mm: BECK SYSHEMS Liv · M750 M750 · DATE · UNE RECEIVER Dener
 - **Wiring (first pass):** 56 connected wire groups from 519 runs, 2 dotted junctions; labelled ends: 84 mm → TOLS; 36 mm → CRI4; 28 mm → DATE, AATFKLAL; 23 mm → SR5; 22 mm → <R8
 
-Every curve, box, word and wire group: [1973 - 750-02-001 - & M750-1 LINE RECEIVER DRIVER SCHEMATIC - DRN DS - ISS 3 (traced).json](../SCHEMATICS/1973%20-%20750-02-001%20-%20%26%20M750-1%20LINE%20RECEIVER%20DRIVER%20SCHEMATIC%20-%20DRN%20DS%20-%20ISS%203%20(traced).json) (the CAD file: `1973 - 750-02-001 - & M750-1 LINE RECEIVER DRIVER SCHEMATIC - DRN DS - ISS 3 (traced).dxf`).
+Every curve, box, word and wire group: [1973 - 750-02-001 - & M750-1 LINE RECEIVER DRIVER SCHEMATIC - DRN DS - ISS 3 (traced).json](../SCHEMATICS/1973%20-%20750-02-001%20-%20%26%20M750-1%20LINE%20RECEIVER%20DRIVER%20SCHEMATIC%20-%20DRN%20DS%20-%20ISS%203%20%28traced%29.json) (the CAD file: `1973 - 750-02-001 - & M750-1 LINE RECEIVER DRIVER SCHEMATIC - DRN DS - ISS 3 (traced).dxf`).
 
 ## Full text
 

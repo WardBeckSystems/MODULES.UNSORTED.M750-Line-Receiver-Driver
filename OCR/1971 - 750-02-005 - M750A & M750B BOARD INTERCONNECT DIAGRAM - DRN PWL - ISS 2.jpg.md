@@ -35,7 +35,7 @@ Wiki page: [M750](../../../../PAGES/M750.md)
 - **Title block:** (179, 15)–(279, 24) mm: DRAWN FOR · DRAWN · FOR · NSOA · M7SOB
 - **Wiring (first pass):** 50 connected wire groups from 453 runs; labelled ends: 494 mm → 2M750B, Jene, R B; 137 mm → 2 2; 127 mm → 202122 23 24252627 2829303i32; 65 mm → PCBI-126, DATA; 42 mm → 15 16 I7 18
 
-Every curve, box, word and wire group: [1971 - 750-02-005 - M750A & M750B BOARD INTERCONNECT DIAGRAM - DRN PWL - ISS 2 (traced).json](../SCHEMATICS/1971%20-%20750-02-005%20-%20M750A%20%26%20M750B%20BOARD%20INTERCONNECT%20DIAGRAM%20-%20DRN%20PWL%20-%20ISS%202%20(traced).json) (the CAD file: `1971 - 750-02-005 - M750A & M750B BOARD INTERCONNECT DIAGRAM - DRN PWL - ISS 2 (traced).dxf`).
+Every curve, box, word and wire group: [1971 - 750-02-005 - M750A & M750B BOARD INTERCONNECT DIAGRAM - DRN PWL - ISS 2 (traced).json](../SCHEMATICS/1971%20-%20750-02-005%20-%20M750A%20%26%20M750B%20BOARD%20INTERCONNECT%20DIAGRAM%20-%20DRN%20PWL%20-%20ISS%202%20%28traced%29.json) (the CAD file: `1971 - 750-02-005 - M750A & M750B BOARD INTERCONNECT DIAGRAM - DRN PWL - ISS 2 (traced).dxf`).
 
 ## Full text
 
